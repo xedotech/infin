@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -18 352 352">
+  <title>Ymir Labs</title>
+  <defs>
+    <clipPath id="cup">
+      <path d="M32 0H320V70C320 82 314 88 304 96L214 172C196 186 156 186 138 172L48 96C38 88 32 82 32 70Z"/>
+    </clipPath>
+  </defs>
+  <rect width="352" height="316" rx="28" fill="#55270e"/>
+  <path fill="#f9f0e0" d="M32 0H320V104C320 112 316 117 310 122L226 194C215 203 212 210 212 222V316H140V222C140 210 137 203 126 194L42 122C36 117 32 112 32 104Z"/>
+  <g clip-path="url(#cup)">
+    <rect width="352" height="200" fill="#d48a28"/>
+    <path fill="#c75b17" d="M0 36C40 36 62 40 94 54C130 70 152 86 178 86C206 86 228 66 262 50C288 38 310 36 352 34V200H0Z"/>
+    <path fill="#a44616" d="M0 72C40 72 64 78 94 98C126 118 150 132 178 132C206 132 228 114 262 94C288 80 310 72 352 70V200H0Z"/>
+  </g>
+</svg>
